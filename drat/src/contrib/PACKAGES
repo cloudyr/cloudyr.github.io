@@ -1856,7 +1856,7 @@ Imports: utils, AzureRMR (>= 2.0.0), AzureGraph (>= 1.1.0), openssl,
 Suggests: knitr, rmarkdown, testthat, uuid, MASS, bcrypt, randomForest,
         plumber, RestRserve, AzureKeyVault
 License: MIT + file LICENSE
-MD5sum: c509a885e18ed6876f510b40db9de3a4
+MD5sum: cad0e460e78add020c7a8496db4a71c0
 NeedsCompilation: no
 
 Package: AzureCosmosR
