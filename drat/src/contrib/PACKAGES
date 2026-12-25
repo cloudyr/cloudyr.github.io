@@ -3310,7 +3310,7 @@ Imports: utils, R6, httr (>= 1.4.0), mime, openssl, xml2, vctrs,
 Suggests: AzureAuth, readr, knitr, rmarkdown, jsonlite, testthat,
         processx, uuid
 License: MIT + file LICENSE
-MD5sum: 617c39d571aec943c4c4e8e5c4c24f82
+MD5sum: f724c3a539bc44675c776ba5590e7b76
 NeedsCompilation: no
 
 Package: AzureTableStor
