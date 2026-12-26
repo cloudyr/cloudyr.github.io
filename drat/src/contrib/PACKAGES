@@ -1601,7 +1601,7 @@ Imports: utils, httr (>= 1.3), openssl, jsonlite, jose, R6, rappdirs
 Suggests: knitr, rmarkdown, testthat, httpuv, shiny, shinyjs, AzureRMR,
         AzureGraph
 License: MIT + file LICENSE
-MD5sum: 3c96d4bc4e2e0b34954dea369a355be3
+MD5sum: 5400d868c218570e3e37a75558469aea
 NeedsCompilation: no
 
 Package: AzureCognitive
