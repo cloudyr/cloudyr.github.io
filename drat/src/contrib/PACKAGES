@@ -2192,7 +2192,7 @@ Imports: AzureAuth (>= 1.0.1), utils, httr (>= 1.3), jsonlite, openssl,
         curl, R6
 Suggests: AzureRMR, vctrs, knitr, rmarkdown, testthat
 License: MIT + file LICENSE
-MD5sum: ada5bbcbd75355b2f67389ed7a315668
+MD5sum: e3026f8f34103084023f1bfcf1a8f44a
 NeedsCompilation: no
 
 Package: AzureKeyVault
